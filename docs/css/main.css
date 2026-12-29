@@ -1,0 +1,28 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /*AI gợi ý, khá đẹp */
+  background-color: #0d1117;
+  color: #0ca159;
+  line-height: 1;
+  max-width: 120px;
+  margin: 20px;
+  padding: 20px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+h4 {
+  font-size: 1rem;
+  color: #FFFFFF;
+  margin-bottom: 5px;
+  margin-top: 10px;
+  letter-spacing: 0.05em
+}
+
+p {
+  font-size: 1rem
+  margin-top: 0;
+}
