@@ -3,8 +3,8 @@ body {
   background-color: #0d1117;
   color: #cefbc5;
   line-height: 1;
-  max-width: 120px;
-  margin: 20px auto;
+  max-width: 700px;
+  margin: 40px auto;
   padding: 20px;
 }
 
@@ -23,6 +23,14 @@ h4 {
 }
 
 p {
-  font-size: 1rem
+  font-size: 1rem;
   margin-top: 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
