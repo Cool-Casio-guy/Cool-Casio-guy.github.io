@@ -2,7 +2,7 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /*AI gợi ý, khá đẹp */
   background-color: #0d1117;
   color: #cefbc5;
-  line-height: 1;
+  line-height: 1.25;
   max-width: 700px;
   margin: 40px auto;
   padding: 20px;
@@ -16,7 +16,7 @@ h3 {
 
 h4 {
   font-size: 1rem;
-  color: #FFFFFF;
+  color: #df4f4f;
   margin-bottom: 5px;
   margin-top: 10px;
   letter-spacing: 0.05em
@@ -33,4 +33,22 @@ ul {
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+
+li a {
+  display: block;
+  padding: 14px;
+  color: #fbf8c5;
+  background-color: #161b22;
+  border: 2px solid #303667; /* 3667 🤑 */
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 400;
+  transition: border-color 0.2s ease-out, transform 0.1s ease-out, backgroud-color 0.2s ease-out;
+}
+
+li a:hover {
+  border-color: #31b021;
+  background-color: #272f3c;
+  transform: translateY(-2px) translateX(2px);
 }
