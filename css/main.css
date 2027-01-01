@@ -8,7 +8,6 @@ body {
 
 .container {
     max-width: 700px;
-    margin: 40px auto;
     padding: 20px;
 }
 
@@ -22,14 +21,43 @@ body {
         lime,
         cyan,
         blue,
-        violet
+        violet,
+        red
     );
     color: white;
+    background-size: 300% 100%;
+    text-shadow: 
+      -1px 1px 0 #000,
+      1px -1px 0 #000,
+      -1px -1px 0 #000,
+      1px 1px 0 #000;
     text-align: center;
     padding: 8px 12px;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: bold;
     box-sizing: border-box;
+    cursor: pointer;
+    user-select: none;
+    animation: rainbow 6s linear infinite;
+}
+
+@keyframes rainbow {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 300% 50%;
+    }
+}
+
+#event-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 9999;
 }
 
 h3 {
@@ -68,7 +96,7 @@ li a {
   border-radius: 6px;
   text-decoration: none;
   font-weight: 400;
-  transition: border-color 0.2s ease-out, transform 0.1s ease-out, backgroud-color 0.2s ease-out;
+  transition: border-color 0.2s ease-out, transform 0.1s ease-out, background-color 0.2s ease-out;
 }
 
 li a:hover {
